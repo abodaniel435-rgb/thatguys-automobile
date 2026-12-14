@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abodaniel435-rgb.github.io/thatguys-automobile/sitemap.xml

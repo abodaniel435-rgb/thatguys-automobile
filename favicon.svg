@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72">
+  <rect width="72" height="72" rx="14" fill="#08090b"/>
+  <path d="M36 4 65 13.5V37c0 17-12 27.5-29 32C19.2 64.5 7 54 7 37V13.5L36 4Z" fill="#08090b" stroke="#c8a45c" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M36 9.5 60 17.8v19.5c0 14-9.8 22.7-24 27.2-14.2-4.5-24-13.2-24-27.2V17.8L36 9.5Z" fill="none" stroke="#c8a45c" stroke-width="1.2" opacity=".55"/>
+  <path d="m36 14 2.5 5.2 5.7.8-4.1 4 .9 5.7L36 27l-5 2.7.9-5.7-4.1-4 5.7-.8L36 14Z" fill="#c8a45c"/>
+  <text x="36" y="54" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="29" font-weight="700" letter-spacing="-1.5" fill="#c8a45c">TG</text>
+  <path d="M26 59h20" stroke="#c8a45c" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+</svg>

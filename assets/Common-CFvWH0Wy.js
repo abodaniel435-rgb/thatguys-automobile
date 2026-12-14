@@ -1,0 +1,6 @@
+import{c as n,j as e}from"./index-KtUv6ixH.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const i=n("TriangleAlert",[["path",{d:"m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3",key:"wmoenq"}],["path",{d:"M12 9v4",key:"juzpu7"}],["path",{d:"M12 17h.01",key:"p32p05"}]]);function d({eyebrow:a,title:s,copy:r,action:t,light:c=!1}){return e.jsxs("div",{className:"section-head reveal",children:[e.jsxs("div",{className:"section-head__copy",children:[e.jsx("span",{className:`eyebrow${c?" eyebrow--light":""}`,children:a}),e.jsx("h2",{children:s}),r&&e.jsx("p",{className:"lead",children:r})]}),t]})}function o({children:a,type:s="warning"}){return e.jsxs("div",{className:`notice${s==="error"?" notice--error":s==="success"?" notice--success":""}`,role:s==="error"?"alert":"status",children:[e.jsx(i,{}),e.jsx("span",{children:a})]})}function h({value:a,label:s,suffix:r="",prefix:t="",decimals:c=0}){return e.jsxs("div",{className:"stat reveal",children:[e.jsxs("div",{className:"stat__value","data-count":a,"data-suffix":r,"data-prefix":t,"data-decimals":c,children:[t,a,r]}),e.jsx("div",{className:"stat__label",children:s})]})}export{o as N,d as S,h as a};
